@@ -167,7 +167,7 @@ const Button = ({ btntext }) => {
 export default Button;
 ```
 
-- `import PropTypes` from "prop-types"를 임포트 하지 않으면 오류가 발생하게 된다. 임포트 후 다음과 같이 작성한다.
+- `import PropTypes from "prop-types"`를 임포트 하지 않으면 오류가 발생하게 된다. 임포트 후 다음과 같이 작성한다.
 
 ```jsx
 import PropTypes from "prop-types";
